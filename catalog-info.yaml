@@ -1,0 +1,10 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: postgres-sample-dbs
+  annotations:
+    github.com/project-slug: santhoshdasari786/postgres-sample-dbs
+spec:
+  type: other
+  lifecycle: unknown
+  owner: santhoshdasari786
