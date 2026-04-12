@@ -6,5 +6,5 @@ metadata:
     github.com/project-slug: santhoshdasari786/postgres-sample-dbs
 spec:
   type: other
-  lifecycle: unknown
+  lifecycle: production
   owner: santhoshdasari786
